@@ -1,6 +1,6 @@
 <div align="center">
 
-# HTTP Fetch Tool 🔍
+# HTTP Fetch Tool 
 
 **Paste the link & See what's actually there.**
 
@@ -21,11 +21,11 @@
 
 | Step | Action |
 |------|--------|
-| 1️⃣ | Paste a URL into the input box and hit **Fetch** |
-| 2️⃣ | Your browser makes the request directly (client-side `fetch`) |
-| 3️⃣ | The response is auto-detected and converted to readable text |
-| 4️⃣ | Status, size, and timing show up in a live badge row |
-| 5️⃣ | Copy the raw output with one click |
+| 1 | Paste a URL into the input box and hit **Fetch** |
+| 2 | Your browser makes the request directly (client-side `fetch`) |
+| 3 | The response is auto-detected and converted to readable text |
+| 4 | Status, size, and timing show up in a live badge row |
+| 5 | Copy the raw output with one click |
 
 ## - Format handling
 
@@ -38,7 +38,9 @@
 
 ## - Usage
 
-No build step, no dependencies, no `npm install`. Just open `fetch-inspector.html` in a browser.
+-- No build step, no dependencies, no `npm install`.
+
+-- Just open `fetch-inspector.html` in a browser.
 
 Try it with URLs that allow cross-origin requests, e.g.:
 
@@ -48,7 +50,7 @@ https://api.github.com/users/octocat
 https://httpbin.org/xml
 ```
 
-## ⚠️ A note on CORS
+## A note on CORS ⚠️
 
 This tool fetches directly from the browser, so it only works against URLs whose servers explicitly allow cross-origin requests (CORS). Many public sites don't, and the browser blocks the response before this page ever sees it — that's a browser security rule, not a bug here.
 
